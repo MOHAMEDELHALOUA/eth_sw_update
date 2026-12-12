@@ -1,0 +1,25 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="vUimY_13KC1O3l5HUny1">
+    <mxGraphModel dx="1058" dy="515" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="583" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Ixw2aC0MkyX7izh_UbYd-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="190" width="680" x="40" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="stm32" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;b&gt;STM32&lt;/b&gt;&lt;br&gt;Microcontroller&lt;br&gt;+ Ethernet MAC/PHY" vertex="1">
+          <mxGeometry height="90" width="180" x="80" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="rpi" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="&lt;b&gt;Raspberry Pi 3&lt;/b&gt;&lt;br&gt;Single-board computer&lt;br&gt;Ethernet NIC" vertex="1">
+          <mxGeometry height="90" width="180" x="500" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="eth" edge="1" parent="1" source="stm32" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;startArrow=block;strokeWidth=2;" target="rpi" value="Ethernet (IEEE 802.3)&lt;br&gt;RJ45 cable, 100BASE-TX">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Ixw2aC0MkyX7izh_UbYd-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;&lt;i&gt;setup&lt;/i&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="370" y="320" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
